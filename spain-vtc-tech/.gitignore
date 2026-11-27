@@ -1,0 +1,30 @@
+# --- Secretos: NUNCA se suben ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+serviceAccount*.json
+*-service-account*.json
+.runtimeconfig.json
+
+# --- Firebase (archivos locales/temporales) ---
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+database-debug.log*
+pubsub-debug.log*
+
+# --- Node / herramientas ---
+node_modules/
+npm-debug.log*
+dist/
+.cache/
+
+# --- Sistema / editor ---
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
